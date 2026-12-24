@@ -1,0 +1,11 @@
+# 가상 피팅(main.ipynb · ACGPN)에만 필요하다. NVIDIA GPU(CUDA)에 맞는 torch를 고를 것.
+gdown
+ipdb
+ipython
+matplotlib
+pillow
+scikit-image
+tensorboardX
+torch
+torchvision
+tqdm

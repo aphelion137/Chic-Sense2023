@@ -29,6 +29,7 @@ venv/
 
 # Model checkpoints, outputs
 *.h5
+!static/*.h5
 *.ckpt
 *.pth
 *.pt
