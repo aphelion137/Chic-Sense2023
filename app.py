@@ -28,7 +28,7 @@ model3 = keras.models.load_model('static/pattern2.h5')
 class_names_model1 = ['T-shirt/top', 'Trouser', 'Pullover', 'Dress', 'Coat',
                       'Sandal', 'Shirt', 'Sneaker', 'Bag', 'Ankle boot']
 
-class_names_model2 = ['Black', 'Blue', 'Green', 'Pink', 'Red', 'White', 'Yellow']
+class_names_model2 = ['Green', 'Blue', 'Black', 'Pink', 'Red', 'White', 'Yellow']
 
 class_names_model3 = ['Dot', 'Floral', 'Plain', 'Striped']
 
