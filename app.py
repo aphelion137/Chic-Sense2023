@@ -149,6 +149,8 @@ def ACGPN():
                        './static/result',
                        './static/cloth',
                        ]:
+            if not os.path.isdir(folder):
+                continue
             for filename in os.listdir(folder):
                 file_path = os.path.join(folder, filename)
                 try:
@@ -188,7 +190,7 @@ def result():
         # 새 파일 저장
         cloth_image_path = './ACGPN/results/test/try-on/test_label/img_result.png'
         if os.path.exists(cloth_image_path):
-            shutil.move(cloth_image_path, "./static/result")
+            shutil.move(cloth_image_path, "./static/result/img_result.png")
             return render_template('result.html')
         else:
             return "오류"
