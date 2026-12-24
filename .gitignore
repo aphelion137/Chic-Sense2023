@@ -43,3 +43,6 @@ venv/
 *.key
 ssl/
 static/ACGPN.json
+
+# Demo mode working copy
+.demo-run/
