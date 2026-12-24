@@ -18,7 +18,7 @@ camera = cv2.VideoCapture(0)
 app = Flask(__name__)
 
 api_endpoint = "https://api.openweathermap.org/data/2.5/weather"
-api_key = "e988dcd5742e41a5b9ca696d6d207115"
+api_key = os.environ.get("OPENWEATHER_API_KEY", "")  # .env.example 참고
 
 
 model1 = keras.models.load_model('static/detection2.h5', compile=False)

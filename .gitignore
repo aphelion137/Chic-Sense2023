@@ -37,3 +37,8 @@ venv/
 *.tmp
 *.bak
 *.swp
+
+# Secrets
+*.key
+ssl/
+static/ACGPN.json
