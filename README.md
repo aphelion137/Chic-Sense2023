@@ -46,8 +46,8 @@ flowchart LR
 필요한 것: git, Python 3.9 또는 3.10(없으면 [uv](https://docs.astral.sh/uv/)), 인터넷. 의존성 설치에 디스크가 1GB 넘게 필요하고 처음에는 몇 분 걸립니다.
 
 ```bash
-git clone https://github.com/aphelion137/Chic-Sense2023.git
-cd Chic-Sense2023
+git clone https://github.com/aphelion137/chic-sense-2023.git
+cd chic-sense-2023
 ./run.sh
 ```
 
